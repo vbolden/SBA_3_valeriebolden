@@ -6,13 +6,13 @@ body {
 
 /* h1 {
     line-height: 2.6rem;
-}
+} */
 
 h2 {
     line-height: 1.5rem;
 }
 
-h3 {
+/* h3 {
     line-height: 1.7rem;
 } */
 
@@ -42,9 +42,9 @@ span {
 
 #week {
     width: 250px;
-    height: 135px;
+    height: 138px;
     object-fit: cover;
-    object-position: 0% -45%;
+    object-position: 0% -50%;
 }
 
 #social {
