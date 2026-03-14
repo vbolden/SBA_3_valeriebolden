@@ -8,6 +8,36 @@ body {
     border: none;
 }
 
+.five-star {
+    width: 150px;
+    height: auto;
+}
+
+span {
+    color: hsl(39, 100%, 71%);
+}
+
+#violet {
+    color: hsl(256, 67%, 59%);
+}
+
+.bg-lt-yellow {
+    background-color: hsl(31, 66%, 93%);
+}
+
+.bg-yellow {
+    background-color: hsl(39, 100%, 71%)
+}
+
+.bg-lt-purple {
+    background-color: hsl(254, 88%, 90%);
+}
+
+.bg-purple {
+    background-color: hsl(256, 67%, 59%);
+    color: hsl(0, 0%, 100%);
+}
+
 .attribution {
     font-size: 11px; text-align: center; 
     }
