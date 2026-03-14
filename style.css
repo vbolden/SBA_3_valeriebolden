@@ -4,6 +4,18 @@ body {
     font-family: 'DM Sans';
 }
 
+/* h1 {
+    line-height: 2.6rem;
+}
+
+h2 {
+    line-height: 1.5rem;
+}
+
+h3 {
+    line-height: 1.7rem;
+} */
+
 .card {
     border: none;
 }
@@ -19,6 +31,27 @@ span {
 
 #violet {
     color: hsl(256, 67%, 59%);
+}
+
+#schedule {
+    width: 226px;
+    height: 320px;
+    object-fit: cover;
+    object-position: 0% 0%;
+}
+
+#week {
+    width: 250px;
+    height: 135px;
+    object-fit: cover;
+    object-position: 0% -45%;
+}
+
+#social {
+    height: 75px;
+    width: 270px;
+    object-fit: cover;
+    object-position: -30% 0%;
 }
 
 .bg-lt-yellow {
