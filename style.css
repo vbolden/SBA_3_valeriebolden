@@ -4,6 +4,10 @@ body {
     font-family: 'Rubik';
 }
 
+.card {
+    border: none;
+}
+
 .attribution {
     font-size: 11px; text-align: center; 
     }
