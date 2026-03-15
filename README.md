@@ -51,4 +51,4 @@ I learned that I need a lot more practice with bootstrap especially using the re
 
 2. My approach was to draw out different nesting methods and try them, once I had a visual of how I wanted to organize the containers and divs it was easier to build the layout. I did the same with the designs, a lot of trial and error to get the right positioning and sizes.
 
-3. Improvements I would make with more time would be ...
+3. Improvements I would make with more time would be to work more on the responsiveness of the webpage. 
