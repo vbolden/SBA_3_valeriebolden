@@ -33,6 +33,11 @@ p {
     height: auto;
 }
 
+#grow {
+    width: 560px; 
+    height: 200px;
+}
+
 span {
     color: hsl(39, 100%, 71%);
 }
@@ -60,6 +65,11 @@ span {
     width: 270px;
     object-fit: cover;
     object-position: -30% 0%;
+}
+
+#five-star {
+    height: 230px; 
+    width:595px;
 }
 
 .bg-lt-yellow {
@@ -95,5 +105,38 @@ span {
 
     .card {
         margin-bottom: 1rem;
+    }
+
+
+}
+
+@media (max-width: 500px) {
+    .row {
+        flex-direction: column;
+    }
+
+    .col-xl-8 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .col-xl-4 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #five-star {
+        width: 350px;
+        height: auto;
+    }
+
+    #grow {
+        width: 350px;
+        height: auto;
+        justify-self: center;
     }
 }
