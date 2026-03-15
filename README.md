@@ -51,4 +51,4 @@ I learned that I need a lot more practice with bootstrap especially using the re
 
 2. My approach was to draw out different nesting methods and try them, once I had a visual of how I wanted to organize the containers and divs it was easier to build the layout. I did the same with the designs, a lot of trial and error to get the right positioning and sizes.
 
-3. Improvements I would make with more time would be to work more on the responsiveness of the webpage. 
+3. Improvements I would make with more time would be to work more on the responsiveness of the webpage. When I began working on the responsiveness of the page I realized that my cards are ordered differently then the given design and I also realized that I could not change my inline css properties using media queries. To fix this I had to add the inline styles to the external css so that I could change the size properties of the cards. I will definitely be trying this challenge again in my free time.

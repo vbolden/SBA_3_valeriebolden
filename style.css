@@ -46,11 +46,15 @@ span {
     color: hsl(256, 67%, 59%);
 }
 
-#schedule {
+#schedule-img {
     width: 226px;
     height: 320px;
     object-fit: cover;
     object-position: 0% 0%;
+}
+
+#schedule-card {
+     width: 250px;
 }
 
 #week {
@@ -105,8 +109,49 @@ span {
 
     .card {
         margin-bottom: 1rem;
+        width: 350px;
+        height: auto;
     }
 
+    .col-xl-8 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .col-xl-4 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #five-star {
+        width: 350px;
+        height: auto;
+    }
+
+    #grow {
+        width: 350px;
+        height: auto;
+        justify-self: center;
+    }
+
+    #grow .card-body {
+        width: 300px;
+        justify-self: center;
+    }
+
+    #schedule-card {
+        width: 350px;
+        height: auto;
+    }
+
+    #schedule-img {
+        width: 100%;
+        object-fit: contain;
+    }
 
 }
 
@@ -138,5 +183,20 @@ span {
         width: 350px;
         height: auto;
         justify-self: center;
+    }
+
+    #schedule-card {
+        width: 350px;
+        height: auto;
+    }
+
+    #schedule-img {
+        width: 100%;
+        object-fit: contain;
+    }
+
+    .card {
+        width: 350px;
+        height: auto;
     }
 }
