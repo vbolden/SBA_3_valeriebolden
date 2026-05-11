@@ -1,6 +1,6 @@
 # Frontend Mentor - Chat app CSS illustration solution
 
-This is a solution to the Bento Grid Challenge (https://www.frontendmentor.io/challenges/chat-app-css-illustration-O5auMkFqY). 
+This is a solution to the Bento Grid Challenge (https://www.frontendmentor.io/challenges/bento-grid-RMydElrlOj). 
 
 ## Table of contents
 
